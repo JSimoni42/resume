@@ -24,6 +24,14 @@ body {
         padding-left: 4px;
         padding-right: 8px;
     }
+
+    .job-header {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        grid-auto-flow: column;
+        justify-content: space-between; 
+    }
 }
 
 // Decrease job-header spacing

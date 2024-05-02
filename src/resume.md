@@ -6,6 +6,7 @@
 :::div{.job-header}
 #### Senior Software Engineer
 ##### Nov. 2021 - Present
+##### TypeScript (ReactJS, ExpressJS), PostgreSQL, Kotlin 
 :::
 - Developed and deployed a static website to demonstrate the value of branded calling; increasing volume of the pre-sales pipeline.
 - Revamped our team's deployment pipleine by building a staging environment and automating workflows; increasing deployment velocity and confidence.
@@ -18,6 +19,7 @@
 :::div{.job-header}
 #### Senior Software Engineer 
 ##### May 2021 - Sep 2021
+##### TypeScript (React Native, NextJS), Ruby on Rails 
 :::
 - Added support for registration & sign-in via single sign-on to the consumer marketplace mobile app; reducing user churn and increasing customer acquisition.
 - Automated creating iOS development builds via a GitHub comment; enabling product and engineering to get on the same page about what changes were on the horizon.
@@ -26,6 +28,7 @@
 :::div{.job-header}
 #### Software Engineer
 ##### March 2019 - Apr 2021
+##### TypeScript, Scala
 :::
 - Built a feature to allow social media marketers to manually arrange social content on their product pages; enabling them to customize pieces of content for specific marketing campaigns.
 - Revamped a rights request workflow that was impacted by Instagram API deprecations; enabling social media managers to continue finding and requesting permission to use Instagram content.
