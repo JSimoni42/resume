@@ -29,8 +29,21 @@ body {
         display: grid;
         grid-template-columns: 1fr 1fr;
         grid-template-rows: 1fr 1fr;
-        grid-auto-flow: column;
+        grid-template-areas: "title title" 
+                                "duration tech-stack";
         justify-content: space-between; 
+
+        *:nth-child(1) {
+            grid-area: title;
+        }
+
+        *:nth-child(2) {
+            grid-area: duration;
+        }
+
+        *:nth-child(3) {
+            grid-area: tech-stack;
+        }
     }
 }
 
