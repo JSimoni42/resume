@@ -4,6 +4,7 @@ body {
     max-width: 816px;
     margin: 0 auto;
     height: 1054px;
+    font-size: 16px;
 }
 
 // Content spacing
@@ -29,8 +30,8 @@ body {
         display: grid;
         grid-template-columns: 1fr 1fr;
         grid-template-rows: 1fr 1fr;
-        grid-template-areas: "title title" 
-                                "duration tech-stack";
+        grid-template-areas: "title duration" 
+                                "tech-stack tech-stack";
         justify-content: space-between; 
 
         *:nth-child(1) {
