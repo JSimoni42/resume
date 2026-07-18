@@ -1,7 +1,12 @@
 name: Build Resume
 
 on:
+    push:
+        branches: [main]
     workflow_dispatch:
+
+permissions:
+    contents: write
 
 jobs:
     build_resume:
@@ -13,6 +18,12 @@ jobs:
                 node-version-file: .nvmrc
             - run: npm install
             - run: npm run build
+            - name: Publish resume.html release
+              uses: softprops/action-gh-release@v2
+              with:
+                tag_name: resume-${{ github.run_number }}
+                name: Résumé build ${{ github.run_number }}
+                files: assets/resume.html
             - run: npm run start-server-exit
               name: Start http server
             - run: npm run --silent capture-pdf > resume.pdf
@@ -21,5 +32,3 @@ jobs:
               with:
                 name: resume
                 path: resume.pdf
-        
-
