@@ -11,11 +11,15 @@ permissions:
 jobs:
     build_resume:
         runs-on: ubuntu-latest
+        env:
+            PUPPETEER_SKIP_DOWNLOAD: true
         steps:
             - uses: actions/checkout@v4
             - uses: actions/setup-node@v4
               with:
                 node-version-file: .nvmrc
+            - uses: browser-actions/setup-chrome@v1
+              id: setup-chrome
             - run: npm install
             - run: npm run build
             - name: Publish resume.html release
@@ -28,6 +32,8 @@ jobs:
               name: Start http server
             - run: npm run --silent capture-pdf > resume.pdf
               name: Capture PDF
+              env:
+                PUPPETEER_EXECUTABLE_PATH: ${{ steps.setup-chrome.outputs.chrome-path }}
             - uses: actions/upload-artifact@v4
               with:
                 name: resume
