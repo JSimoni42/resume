@@ -7,9 +7,9 @@
 #### Senior Software Engineer
 ##### Nov. 2021 - Present
 :::
-- Developed and deployed a static website to demonstrate the value of branded calling; increasing volume of the pre-sales pipeline.
+- Established our team as VOIP/SIP subject-matter-experts; partnering with carrier engineers to build and own our voice-analytics pipeline.
 - Revamped our team's deployment pipleine by building a staging environment and automating workflows; increasing deployment velocity and confidence.
-- Developed an Android app to create a lightweight deployment option for our marketing analytics application; shortening the setup process from weeks to days.
+- Hardened our platform by migrating to Kubernetes and integrating with SIP trunk providers, enabling partnership with Sales and Data Science.
 - Increased the scalability and resiliency of our physically-hosted application by integrating with a cloud-hosted provider; enabling my team to deploy our application in countries where Hiya does not have an office.
 - Improved observability across my team's applications by adding a distributed metrics and logging pipeline.
 - Served as primary technical mentor for a summer intern; creating an internship project and meeting regularly to discuss technical challenges.
