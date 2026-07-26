@@ -7,11 +7,11 @@
 #### Senior Software Engineer
 ##### Nov. 2021 - Present
 :::
-- Established our team as VOIP/SIP subject-matter-experts; partnering with carrier engineers to build and own our voice-analytics pipeline.
-- Revamped our team's deployment pipleine by building a staging environment and automating workflows; increasing deployment velocity and confidence.
-- Hardened our platform by migrating to Kubernetes and integrating with SIP trunk providers, enabling partnership with Sales and Data Science.
 - Increased the scalability and resiliency of our physically-hosted application by integrating with a cloud-hosted provider; enabling my team to deploy our application in countries where Hiya does not have an office.
+- Hardened our platform by migrating to Kubernetes and integrating with SIP trunk providers, enabling partnership with Sales and Data Science.
+- Revamped our team's deployment pipleine by building a staging environment and automating workflows; increasing deployment velocity and confidence.
 - Improved observability across my team's applications by adding a distributed metrics and logging pipeline.
+- Became the team's VOIP reference point, partnering with carrier engineers to build and own our in-call voice-analytics pipeline.
 - Served as primary technical mentor for a summer intern; creating an internship project and meeting regularly to discuss technical challenges.
 
 ### Tavour - Craft Beer Marketplace
